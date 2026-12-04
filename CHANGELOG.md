@@ -1,4 +1,4 @@
-### v1.0.0 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 3, 2026 at 9:09 PM (UTC+8)</span></small>
+### v1.0.0 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 3, 2026</span></small>
 
 Spaceset 1.0 is here. Save your Mac workspace and restore your window layouts across displays and macOS Spaces.
 
