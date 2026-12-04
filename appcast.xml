@@ -5,12 +5,12 @@
     <link>https://github.com/winddpan/Spaceset-Release</link>
     <description>Spaceset Updates</description>
     <item>
-      <title>Version 0.4.1-beta</title>
-      <sparkle:releaseNotesLink xml:lang="en">https://raw.githubusercontent.com/winddpan/Spaceset-Release/refs/heads/main/CHANGELOG-beta.md</sparkle:releaseNotesLink>
-      <sparkle:releaseNotesLink xml:lang="zh-CN">https://raw.githubusercontent.com/winddpan/Spaceset-Release/refs/heads/main/CHANGELOG-CN-beta.md</sparkle:releaseNotesLink>
-      <pubDate>Wed, 25 Nov 2026 17:33:48 +0800</pubDate>
-      <sparkle:channel>beta</sparkle:channel>
-      <enclosure url="https://github.com/winddpan/Spaceset-Release/releases/download/0.4.1-beta/spaceset-0.4.1-beta.zip" sparkle:version="0.4.1-beta" sparkle:shortVersionString="0.4.1-beta" length="13436759" sparkle:edSignature="j65UwRH01yEYGgm4rrLiQlwEXjixEr0R5+fWA0Oj3oGaHSSlhvNaxxRIKx3Zt920/AtHbK0m3AZM3A0he8tEDw==" type="application/octet-stream" />
+      <title>Version 1.0.0</title>
+      <sparkle:releaseNotesLink xml:lang="en">https://raw.githubusercontent.com/winddpan/Spaceset-Release/refs/heads/main/CHANGELOG.md</sparkle:releaseNotesLink>
+      <sparkle:releaseNotesLink xml:lang="zh-CN">https://raw.githubusercontent.com/winddpan/Spaceset-Release/refs/heads/main/CHANGELOG-CN.md</sparkle:releaseNotesLink>
+      <pubDate>Fri, 04 Dec 2026 16:45:04 +0800</pubDate>
+      <enclosure url="https://github.com/winddpan/Spaceset-Release/releases/download/1.0.0/spaceset-1.0.0.zip" sparkle:version="1.0.0" sparkle:shortVersionString="1.0.0" length="14033500" sparkle:edSignature="Ff05ToLrobI/BT9InPXmnx8OeN+P6cXpuorb4F6jCNnu2NFKksugFpw4Utq1Vnxco64n1bQZlngJejC8xqW1AA==" type="application/octet-stream" />
+      <sparkle:minimumAutoupdateVersion>1.0.0</sparkle:minimumAutoupdateVersion>
     </item>
   </channel>
 </rss>

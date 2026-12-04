@@ -1,1 +1,7 @@
-# Spaceset
+### v1.0.0 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 3, 2026 at 9:09 PM (UTC+8)</span></small>
+
+Spaceset 1.0 is here. Save your Mac workspace and restore your window layouts across displays and macOS Spaces.
+
+- Restore from the menu bar, with a shortcut, or from the screen edge. Pro can also restore automatically when you reconnect a display.
+- Reopen Chrome tabs and Xcode projects, or stash your current workspace for later.
+- Edit layouts on a visual canvas and import Tangrid workspaces and tiled layouts.
