@@ -1,4 +1,4 @@
-### v1.0.0 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">2026年12月3日 21:09（UTC+8）</span></small>
+### v1.0.0 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">2026年12月3日</span></small>
 
 Spaceset 1.0 正式发布。保存 Mac 工作区，随时恢复跨显示器和 macOS 虚拟桌面（Spaces）的窗口布局。
 
