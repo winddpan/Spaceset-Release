@@ -1,3 +1,9 @@
+### v1.0.1 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">2026年12月10日</span></small>
+- 新增了复制工作区配置的功能
+- 修复了一个可能会导致恢复时卡死在恢复界面的问题
+- 修复了一个切换Space错误的问题
+- 修复了在MissionControl触发时恢复错误的问题
+
 ### v1.0.0 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">2026年12月3日</span></small>
 
 Spaceset 1.0 正式发布。保存 Mac 工作区，随时恢复跨显示器和 macOS 虚拟桌面（Spaces）的窗口布局。
