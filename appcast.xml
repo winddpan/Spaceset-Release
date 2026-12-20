@@ -5,11 +5,11 @@
     <link>https://github.com/winddpan/Spaceset-Release</link>
     <description>Spaceset Updates</description>
     <item>
-      <title>Version 1.0.1</title>
+      <title>Version 1.0.2</title>
       <sparkle:releaseNotesLink xml:lang="en">https://raw.githubusercontent.com/winddpan/Spaceset-Release/refs/heads/main/CHANGELOG.md</sparkle:releaseNotesLink>
       <sparkle:releaseNotesLink xml:lang="zh-CN">https://raw.githubusercontent.com/winddpan/Spaceset-Release/refs/heads/main/CHANGELOG-CN.md</sparkle:releaseNotesLink>
-      <pubDate>Thu, 10 Dec 2026 22:33:16 +0800</pubDate>
-      <enclosure url="https://github.com/winddpan/Spaceset-Release/releases/download/1.0.1/spaceset-1.0.1.zip" sparkle:version="1.0.1" sparkle:shortVersionString="1.0.1" length="13911748" sparkle:edSignature="IC+Z1FuskJ3nbPk6v1ILdH66u4wK47AYV/uQPBRYEGFqJXPz6ulNmf1otjayB3V9xUxg+WV6q8YOQJqt0nhDCQ==" type="application/octet-stream" />
+      <pubDate>Sun, 20 Dec 2026 12:32:35 +0800</pubDate>
+      <enclosure url="https://github.com/winddpan/Spaceset-Release/releases/download/1.0.2/spaceset-1.0.2.zip" sparkle:version="1.0.2" sparkle:shortVersionString="1.0.2" length="14893431" sparkle:edSignature="C7Ujoxum1jwge33xvcnZzL+MUC76VOZbdsGmjLk3F5I7jGde7kehbTskgYKguf0vwOPwhniPTyolrHd46qwfAg==" type="application/octet-stream" />
     </item>
   </channel>
 </rss>

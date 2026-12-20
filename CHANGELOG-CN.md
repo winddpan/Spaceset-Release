@@ -1,3 +1,7 @@
+### v1.0.2<small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">2026年12月20日</span></small>
+- 兼容 macOS 27.3
+- Zen浏览器模板
+
 ### v1.0.1 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">2026年12月10日</span></small>
 - 新增了复制工作区配置的功能
 - 修复了一个可能会导致恢复时卡死在恢复界面的问题

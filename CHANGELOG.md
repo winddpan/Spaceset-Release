@@ -1,3 +1,7 @@
+### v1.0.2<small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 20, 2026</span></small>
+- Compatible with macOS 27.3
+- Zen browser templates
+
 ### v1.0.1 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 10, 2026</span></small>
 - Added the ability to duplicate workspace profile
 - Fixed an issue that could cause restore to get stuck on the restore screen
