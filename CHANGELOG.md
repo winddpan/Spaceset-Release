@@ -1,3 +1,9 @@
+### v1.0.3<small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 28, 2026</span></small>
+
+- **Display triggers** can now restore a workspace when your displays match a saved combination
+- **Automatic workspace restores and desktop migrations** now include a 5-second countdown so you can start immediately or cancel
+- **New Window Timeout** is now adjustable under General → Workspace Restore
+
 ### v1.0.2<small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 20, 2026</span></small>
 - Compatible with macOS 27.3
 - Zen browser templates

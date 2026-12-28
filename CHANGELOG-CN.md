@@ -1,3 +1,9 @@
+### v1.0.3<small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">2026年12月28日</span></small>
+
+- **触发器** 支持按显示器组合自动恢复工作区
+- **工作区自动恢复与桌面迁移** 新增 5 秒倒计时，可立即执行或取消
+- **新窗口等待时间** 可在「通用」的「工作区恢复」中调整
+
 ### v1.0.2<small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">2026年12月20日</span></small>
 - 兼容 macOS 27.3
 - Zen浏览器模板
